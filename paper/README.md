@@ -1,13 +1,30 @@
-# Research manuscript
+# Research Manuscript
 
-This directory is reserved for the approved manuscript and publication-related materials for QDot_RobustML.
+## Final Research Paper
 
-## Planned contents
-- The final author-approved manuscript (PDF).
-- An editable source document, if the authors agree to share it.
-- Supplementary material, if applicable and approved for public release.
+**Title:** Evaluating the Effect of Training-Noise Diversity on Quantum-Dot Charge-State Classification Robustness Using QFlow 2.0
 
-## Version and sharing policy
-Only a version approved for public distribution should be committed here. Drafts containing private supervisor comments, internal review notes, personal information, or third-party material without permission should not be uploaded.
+**Author:** Yuvraj Tayal  
+**Affiliation:** ITM University, Gwalior, India
 
-The manuscript's authorship, affiliations, acknowledgements, and publication status must match the final approved document. The presence of this directory does not imply journal or conference acceptance.
+### Manuscript
+
+The final research manuscript is available below:
+
+[Download the final research paper](QDot_RobustML_Final_Research_Paper.pdf)
+
+### Research scope
+
+The manuscript investigates the effect of training-noise composition on quantum-dot charge-state classification using three machine-learning architectures:
+
+- Random Forest
+- XGBoost
+- Multilayer Perceptron
+
+It evaluates clean-only, normal-only and mixed-noise training strategies across clean, normal-noise and uniform-noise measurement conditions.
+
+### Document status
+
+This is the final manuscript approved for the project.
+
+The repository copy is provided for academic documentation and research reference. Any future corrections or publication updates should be reflected in a clearly identified version.
